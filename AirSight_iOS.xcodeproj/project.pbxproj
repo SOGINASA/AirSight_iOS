@@ -45,6 +45,26 @@
 			path = AirSight_iOSUITests;
 			sourceTree = "<group>";
 		};
+		B61D72C92E90ECCD00837EEA /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B61D72F82E90EF7D00837EEA /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B61D73492E90F10100837EEA /* Utils */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		B61D73652E90F18A00837EEA /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,10 +95,14 @@
 		B61D72962E90EBD000837EEA = {
 			isa = PBXGroup;
 			children = (
+				B61D73652E90F18A00837EEA /* Resources */,
+				B61D73492E90F10100837EEA /* Utils */,
+				B61D72C92E90ECCD00837EEA /* Core */,
 				B61D72A12E90EBD100837EEA /* AirSight_iOS */,
 				B61D72AF2E90EBD200837EEA /* AirSight_iOSTests */,
 				B61D72B92E90EBD200837EEA /* AirSight_iOSUITests */,
 				B61D72A02E90EBD100837EEA /* Products */,
+				B61D72F82E90EF7D00837EEA /* Views */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +133,10 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B61D72A12E90EBD100837EEA /* AirSight_iOS */,
+				B61D72C92E90ECCD00837EEA /* Core */,
+				B61D72F82E90EF7D00837EEA /* Views */,
+				B61D73492E90F10100837EEA /* Utils */,
+				B61D73652E90F18A00837EEA /* Resources */,
 			);
 			name = AirSight_iOS;
 			packageProductDependencies = (
@@ -400,6 +428,7 @@
 				DEVELOPMENT_TEAM = TQL54UL7LY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AirSight-iOS-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +457,7 @@
 				DEVELOPMENT_TEAM = TQL54UL7LY;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "AirSight-iOS-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
